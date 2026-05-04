@@ -13,7 +13,7 @@ int main()
     while (t--)
     {
         long long int arr[7] = {0};
-        long long int max = 0;
+        long long int max = LLONG_MIN;
         long long int sum = 0;
         for (int i = 0; i < 7; ++i)
         {
